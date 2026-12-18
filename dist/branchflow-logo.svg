@@ -1,0 +1,22 @@
+<svg width="220" height="48" viewBox="0 0 220 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- App Icon Mark -->
+  <rect width="48" height="48" rx="12" fill="#182234" stroke="#2563EB" stroke-width="1.5"/>
+  <!-- Stem -->
+  <rect x="13" y="11" width="5" height="26" rx="2.5" fill="#38BDF8"/>
+  <!-- Top Loop -->
+  <path d="M16 14C26 12 36 16 35 22C34 27 24 27 16 27" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bottom Loop -->
+  <path d="M16 26C30 25 40 29 38 36C36 42 24 39 16 36" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Amber Pulse Dot -->
+  <circle cx="36" cy="22" r="3" fill="#F59E0B"/>
+
+  <!-- Brand Typography -->
+  <text x="60" y="27" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" fill="#FFFFFF">Branch<tspan fill="#38BDF8">Flow</tspan></text>
+  
+  <!-- BMP Badge -->
+  <rect x="172" y="12" width="40" height="18" rx="4" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-width="1"/>
+  <text x="178" y="25" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="10" fill="#F59E0B" letter-spacing="1">BMP</text>
+  
+  <!-- Subtitle -->
+  <text x="60" y="40" font-family="'Sarabun', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" fill="#94A3B8" letter-spacing="0.5">BUSINESS MANAGEMENT PLATFORM</text>
+</svg>
